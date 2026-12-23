@@ -71,10 +71,3 @@ Hi, I'm **Kelvin**, also known as **frost**. I'm a game developer from Brazil �
 > Yes. 🐈‍⬛
 
 </details>
-
-## Bonus stage
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kelvinRosa/kelvinrosa/output/pacman-contribution-graph-dark.svg" />
-  <img src="https://raw.githubusercontent.com/kelvinRosa/kelvinrosa/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man eating my GitHub contributions" />
-</picture>
